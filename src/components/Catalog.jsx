@@ -59,7 +59,7 @@ function Catalog({
           <option>Все</option>
           <option>Фруктовые</option>
           <option>Освежающие</option>
-          <option>Выпечка</option>
+          <option>Десертные</option>
         </select>
 
         <select
