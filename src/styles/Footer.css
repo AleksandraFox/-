@@ -1,0 +1,61 @@
+.footer{
+
+    background:#111827;
+
+    color:white;
+
+    text-align:center;
+
+    padding:70px 20px;
+
+}
+
+.footer h2{
+
+    margin-bottom:15px;
+
+}
+
+.footer p{
+
+    color:#7883fb;
+
+}
+
+.footer-links{
+
+    margin:30px 0;
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:30px;
+
+    flex-wrap:wrap;
+
+}
+
+.footer-links a{
+
+    color:white;
+
+    text-decoration:none;
+
+    transition:.3s;
+
+}
+
+.footer-links a:hover{
+
+    color:#3b82f6;
+
+}
+
+.copyright{
+
+    margin-top:30px;
+
+    color:#94a3b8;
+
+}

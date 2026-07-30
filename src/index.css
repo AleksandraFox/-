@@ -1,0 +1,108 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  min-height: 100vh;
+  color: white;
+  overflow-x: hidden;
+
+  background: linear-gradient(
+    -45deg,
+    #120018,
+    #3b0764,
+    #0f172a,
+    #1e1b4b
+  );
+
+  background-size: 400% 400%;
+  animation: gradientMove 15s ease infinite;
+}
+
+
+@keyframes gradientMove {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+.smoke {
+
+  position:fixed;
+  
+  width:400px;
+  height:400px;
+  
+  border-radius:50%;
+  
+  filter:blur(100px);
+  
+  opacity:.35;
+  
+  z-index:-1;
+  
+  }
+  
+  
+  .smoke1 {
+  
+  background:#ec4899;
+  
+  top:10%;
+  left:10%;
+  
+  animation:
+  float 8s infinite alternate;
+  
+  }
+  
+  
+  
+  .smoke2 {
+  
+  background:#06b6d4;
+  
+  bottom:10%;
+  right:10%;
+  
+  animation:
+  float 10s infinite alternate-reverse;
+  
+  }
+  
+  
+  
+  @keyframes float {
+  
+  from{
+  
+  transform:
+  translateY(0);
+  
+  }
+  
+  
+  to{
+  
+  transform:
+  translateY(80px);
+  
+  }
+  
+  }

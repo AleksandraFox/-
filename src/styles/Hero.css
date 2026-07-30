@@ -1,0 +1,323 @@
+.hero {
+
+  min-height: 90vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+
+  padding: 0 20px;
+
+
+
+
+  background-image:
+
+    linear-gradient(
+      180deg,
+      rgba(2, 6, 23, 0.75),
+      rgba(15, 23, 42, 0.85)
+    ),
+
+    linear-gradient(
+      135deg,
+      rgba(37, 99, 235, 0.75),
+      rgba(14, 116, 144, 0.65),
+      rgba(30, 27, 75, 0.85)
+    ),
+
+    url("../assets/hookah-smoke.png");
+
+
+  background-size: cover;
+
+  background-position: center;
+
+
+  color: white;
+
+
+  position: relative;
+
+  overflow: hidden;
+
+}
+
+
+
+
+.hero::before {
+
+  content: "";
+
+  position: absolute;
+
+  inset: -150px;
+
+
+  background:
+
+
+    radial-gradient(
+      circle at 30% 40%,
+      rgba(56, 189, 248, 0.45),
+      transparent 40%
+    ),
+
+
+    radial-gradient(
+      circle at 75% 60%,
+      rgba(99, 102, 241, 0.5),
+      transparent 45%
+    );
+
+
+  filter: blur(70px);
+
+
+  animation:
+    smokeMove 12s infinite alternate;
+
+
+  z-index: 1;
+
+}
+
+
+
+
+
+.hero::after {
+
+  content: "";
+
+  position: absolute;
+
+  inset: 0;
+
+
+  background:
+
+    radial-gradient(
+      ellipse at center,
+      transparent 20%,
+      rgba(2,6,23,0.8) 90%
+    );
+
+
+  z-index: 1;
+
+}
+
+
+
+
+
+/* КОНТЕНТ */
+
+.hero-content {
+
+  max-width: 750px;
+
+
+  animation:
+    fadeUp 1s ease;
+
+
+  position: relative;
+
+  z-index: 2;
+
+}
+
+
+
+
+
+.hero h1 {
+
+  font-size: 64px;
+
+  margin-bottom: 25px;
+
+
+  background:
+
+    linear-gradient(
+      90deg,
+      #e4f7ff,
+      #e7e9ff,
+      #fce8ff
+    );
+
+
+  -webkit-background-clip: text;
+
+  color: transparent;
+
+
+  text-shadow:
+
+    0 0 40px rgba(56,189,248,.5);
+
+}
+
+
+
+
+
+.hero p {
+
+  font-size: 22px;
+
+  line-height: 1.6;
+
+  margin-bottom: 40px;
+
+}
+
+
+
+
+
+.hero-btn {
+
+  display: inline-block;
+
+
+  padding: 18px 40px;
+
+
+  background:
+
+    linear-gradient(
+      135deg,
+      #3934b9,
+      #492abb,
+      #7b1dc2,
+      #3f82ca
+    );
+
+
+  color: #f7ebff;
+
+
+  text-decoration: none;
+
+
+  font-weight: bold;
+
+
+  border-radius: 40px;
+
+
+  transition: .3s;
+
+}
+
+
+
+
+
+.hero-btn:hover {
+
+  transform:
+
+    translateY(-5px);
+
+
+  box-shadow:
+
+    0 10px 25px rgb(242,255,100);
+
+}
+
+
+
+
+
+
+@keyframes fadeUp {
+
+
+  from {
+
+    opacity:0;
+
+    transform:
+      translateY(40px);
+
+  }
+
+
+  to {
+
+    opacity:1;
+
+    transform:
+      translateY(0);
+
+  }
+
+}
+
+
+
+
+
+
+@keyframes smokeMove {
+
+
+  from {
+
+
+    transform:
+
+      translate(-30px,0)
+
+      scale(1);
+
+
+  }
+
+
+  to {
+
+
+    transform:
+
+      translate(50px,40px)
+
+      scale(1.25);
+
+
+  }
+
+}
+
+
+
+
+
+@media (max-width:768px){
+
+
+.hero h1{
+
+    font-size:42px;
+
+}
+
+
+
+.hero p{
+
+    font-size:18px;
+
+}
+
+
+}
